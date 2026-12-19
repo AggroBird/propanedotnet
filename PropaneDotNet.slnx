@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PropaneDotNet.Core/PropaneDotNet.Core.csproj" />
+  <Project Path="PropaneDotNet.Runtime/PropaneDotNet.Runtime.csproj" />
+  <Project Path="PropaneDotNet.Toolchain/PropaneDotNet.Toolchain.csproj" />
+</Solution>
