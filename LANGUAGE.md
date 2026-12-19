@@ -2,8 +2,6 @@
 
 The following documents defines the Propane language standard as implemented by the standard Propane toolchain.
 
-:warning: **This document is incomplete, and will continue to undergo changes.**
-
 ## Types
 
 Propane is a strongly typed language. Because Propane is designed to be translatable to C, the language shares many similarities to the C standard.
