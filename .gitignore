@@ -1,0 +1,31 @@
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+artifacts/
+.idea/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+bld/
+[Bb]in/
+[Oo]bj/
+MSBuild_Logs/
+msbuild.log
+msbuild.err
+msbuild.wrn
+*.binlog
+*.pp
+.deps/
+.dirstamp
+.libs/
+*.lo
+*.o
+*.exe
+
+# Visual Studio
+.vs/
