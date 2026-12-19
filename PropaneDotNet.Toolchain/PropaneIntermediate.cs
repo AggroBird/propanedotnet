@@ -578,10 +578,13 @@ namespace PropaneDotNet.Toolchain
             }
             else if (BaseTypes.IsBaseType(lhsType))
             {
-                // Ensure arithmetic conversions
-                if (!BaseTypes.ExplicitConversionAllowed(lhsType, rhsArg.resultType))
+                if (!BaseTypes.IsIntegral(lhsType) || !rhsFlags.IsPointerType)
                 {
-                    throw new PropaneLanguageException($"Invalid explicit conversion between types '{GetName(lhsType)}' and '{GetName(rhsArg.resultType)}'");
+                    // Ensure arithmetic conversions
+                    if (!BaseTypes.ExplicitConversionAllowed(lhsType, rhsArg.resultType))
+                    {
+                        throw new PropaneLanguageException($"Invalid explicit conversion between types '{GetName(lhsType)}' and '{GetName(rhsArg.resultType)}'");
+                    }
                 }
             }
             else

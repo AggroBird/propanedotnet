@@ -69,7 +69,7 @@ Assemblies can be fed into a translator to generate other programming languages 
 - Virtual Machine to execute bytecode directly in a runtime
 - Tools to generate Propane from and to text files
 - Generator that converts assemblies into C code or CLI assemblies, ready to be compiled or executed on most platforms
-- Call functions from C directly or from dynamic libraries
+- Call functions from C/CLI directly or from dynamic libraries
 
 ## Version history
 

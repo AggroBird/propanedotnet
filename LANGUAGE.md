@@ -226,13 +226,11 @@ If the types are not the same, the following conversions are possible:
 | Left-hand type | Right-hand type | `set` | `conv` |
 |---|---|---|---|
 | arithmetic | arithmetic | only if implicit conversion is possible (see Arithmetic conversion rules) | always, regardless of data loss |
-| arithmetic | `void*` | no | converts the address to an arithmetic value, regardless of data loss |
-| arithmetic | any other pointer type | no | no |
+| integral | pointer | no | converts the address to an integral value, regardless of data loss |
 | pointer | integral | no | converts the value to an address, regardless of data loss |
-| pointer | floating point | no | no |
 | pointer | pointer of another type | no | copies the address, only the underlying type of the pointer changes |
 
-To convert a typed pointer to an arithmetic value, first `conv` it to `void*`. Signature types cannot be converted to or from any other type.
+Signature types cannot be converted to or from any other type.
 
 Constants follow slightly different rules:
 * An integral constant is accepted as the right-hand operand of any instruction whose left-hand type is integral and can represent its value, even if implicit conversion between the types is not possible. For example, `set` or `add` of the constant `5` to a `byte`, or `cgt` of a `ulong` against the constant `2`.
